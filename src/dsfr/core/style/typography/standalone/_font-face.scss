@@ -4,7 +4,7 @@
 ////
 
 @mixin standalone-font-face($id, $subset, $types) {
-  $family: 'Marianne-#{$id}';
+  $family: 'system-ui';
 
   @at-root {
     @each $type in $types {
@@ -19,6 +19,6 @@
     }
   }
 
-  font-family: $family, arial, sans-serif;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
   @include font-smoothing;
 }

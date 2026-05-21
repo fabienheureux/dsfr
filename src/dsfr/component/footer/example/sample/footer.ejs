@@ -23,10 +23,10 @@ if (footer.brand === true) {
 if (footer.content === true) data.content = {
   desc: lorem('', 240),
   links: [
-    {label: 'info.gouv.fr', href: 'https://info.gouv.fr', blank: true, attributes: { title: getBlankTitle('info.gouv.fr') }},
-    {label: 'service-public.gouv.fr', href: 'https://service-public.gouv.fr', blank: true, attributes: { title: getBlankTitle('service-public.gouv.fr') }},
-    {label: 'legifrance.gouv.fr', href: 'https://legifrance.gouv.fr', blank: true, attributes: { title: getBlankTitle('legifrance.gouv.fr') }},
-    {label: 'data.gouv.fr', href: 'https://data.gouv.fr', blank: true, attributes: { title: getBlankTitle('data.gouv.fr') }}
+    {label: 'info.gouv.fr', href: 'https://example.org/info', blank: true, attributes: { title: getBlankTitle('info.gouv.fr') }},
+    {label: 'service-public.gouv.fr', href: 'https://example.org/service', blank: true, attributes: { title: getBlankTitle('service-public.gouv.fr') }},
+    {label: 'legifrance.gouv.fr', href: 'https://example.org/legifrance', blank: true, attributes: { title: getBlankTitle('legifrance.gouv.fr') }},
+    {label: 'data.gouv.fr', href: 'https://example.org/data', blank: true, attributes: { title: getBlankTitle('data.gouv.fr') }}
   ]
 };
 
@@ -59,7 +59,7 @@ if (footer.bottom === true) data.bottom = {
     {label: 'Données personnelles', href: footer.href},
     {label: 'Gestion des cookies', href: footer.href}
   ],
-  copyright: `Sauf mention explicite de propriété intellectuelle détenue par des tiers, les contenus de ce site sont proposés sous <a href="https://github.com/etalab/licence-ouverte/blob/master/LO.md" target="_blank" rel="noopener external" title="${getBlankTitle('Licence etalab')}">licence etalab-2.0</a>`
+  copyright: `Sauf mention explicite de propriété intellectuelle détenue par des tiers, les contenus de ce site sont proposés sous <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener external" title="${getBlankTitle('Licence etalab')}">MIT license</a>`
 };
 %>
 

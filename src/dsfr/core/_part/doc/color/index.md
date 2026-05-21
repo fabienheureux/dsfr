@@ -12,7 +12,7 @@ order: 3
 
 # Couleurs - Utilisation dans le DSFR
 
-La palette de couleurs du Système de Design de l'État n’est pas utilisée à l'état brut dans les composants : elle sert de fondation à une nomenclature contextuelle, exprimée par des design tokens de décision.
+La palette de couleurs du dedesfr n’est pas utilisée à l'état brut dans les composants : elle sert de fondation à une nomenclature contextuelle, exprimée par des design tokens de décision.
 
 > [!NOTE]
 > On distingue deux typologies de “design token” que nous utilisons pour les couleurs : option et décision. Les “options” sont les tokens de couleurs hors contexte, la palette brute à votre disposition. En pratique, les “décisions” recensent les usages contextuels de ces options dans le Système de Design (par exemple, sur un fond, une bordure, un texte).
@@ -100,7 +100,7 @@ Chaque token fait référence à deux couleurs de la palette d’options : une p
 
 ## Les usages
 
-Il est recommandé d’utiliser autant que possible les tokens de décision lors de la création d'écrans à partir du Système de Design de l'État:
+Il est recommandé d’utiliser autant que possible les tokens de décision lors de la création d'écrans à partir du dedesfr:
 
 - Si le bon token n’existe pas, se référer aux couleurs d’options, en prenant garde à respecter les correspondance thème clair / thème sombre. Vous pouvez aussi nous signaler votre nouveau cas d’usage sur Slack , avec un ticket ou lors des bureaux !
 - Les tokens sont présents dans libraires Sketch et Figma, ainsi que dans le code, avec à chaque fois de petites spécificités liées à l’outil.
@@ -120,4 +120,4 @@ L’accentuation des composants est réglementée : un tableau récapitulatif de
 - Tag (Fond , texte et icône)
 - Tuile (Fond blanc ou gris)
 
-D’autres composants seront ajoutés à ce périmètre au fur et à mesure des mises à jour du Système de Design de l'État. N’hésitez pas à nous faire des suggestions sur le sujet, sur le Slack ou [en ouvrant un ticket](https://gouvfr.atlassian.net/servicedesk/customer/portals).
+D’autres composants seront ajoutés à ce périmètre au fur et à mesure des mises à jour du dedesfr. N’hésitez pas à nous faire des suggestions sur le sujet, sur le Slack ou [en ouvrant un ticket](https://gouvfr.atlassian.net/servicedesk/customer/portals).

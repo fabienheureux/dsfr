@@ -103,7 +103,7 @@ L'état désactivé indique que l’utilisateur ne peut pas interagir avec la ca
 ::dsfr-doc-storybook{storyId=checkboxes-group--disabled}
 
 > [!NOTE]
-> L'état “Indeterminate” n’est pas géré actuellement par le Système de Design de l'Etat.
+> L'état “Indeterminate” n’est pas géré actuellement par le dedesfr.
 
 ### Personnalisation
 

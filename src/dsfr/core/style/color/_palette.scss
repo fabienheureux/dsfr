@@ -1,0 +1,53 @@
+////
+/// dedesfr palette overlay
+///
+/// Maps upstream DSFR token names to Radix Colors equivalents. Kept as a
+/// drop-in replacement of `_palette.scss` so the SCSS pipeline produces the
+/// same CSS variables — only the resolved values change.
+///
+/// NOTE: This is a starter palette. Iterate as the replay run surfaces
+/// mismatches. Reference: https://www.radix-ui.com/colors
+////
+
+// --- Radix slate (neutral) ---
+$slate-1:  #fbfcfd;
+$slate-2:  #f8f9fa;
+$slate-6:  #d7dbdf;
+$slate-9:  #8b96a3;
+$slate-11: #687076;
+$slate-12: #11181c;
+
+// --- Radix blue (primary action) ---
+$blue-3:   #edf6ff;
+$blue-9:   #0091ff;
+$blue-10:  #0081f1;
+$blue-11:  #006adc;
+
+// --- Radix red (error / danger) ---
+$red-3:    #ffefef;
+$red-9:    #e5484d;
+$red-11:   #cd2b31;
+
+// --- Radix green (success) ---
+$green-3:  #e9f9ee;
+$green-9:  #30a46c;
+$green-11: #18794e;
+
+// --- Radix amber (warning) ---
+$amber-3:  #fff4d5;
+$amber-9:  #ffb224;
+$amber-11: #ad5700;
+
+// --- Mapping to DSFR token names ---
+// These are the names referenced by component SCSS. Keep the variable
+// identifiers identical to upstream — only the hex values are ours.
+$grey-50:    $slate-1;
+$grey-100:   $slate-2;
+$grey-300:   $slate-6;
+$grey-500:   $slate-9;
+$grey-700:   $slate-11;
+$grey-900:   $slate-12;
+
+$blue-france-sun-113-625: $blue-9;
+$blue-france-main-525:    $blue-10;
+$blue-france-925-125:     $blue-11;

@@ -6,7 +6,7 @@ shortDescription: Principes, style, couleurs et intégration des pictogrammes da
 keywords: pictogramme, DSFR, icônes, svg, artwork, contribution, design système, accessibilité, grille, style filaire, fr-artwork
 cover: ../_asset/pictogram/cover/cover.png
 excerpt: Les pictogrammes du DSFR sont des représentations visuelles explicites et normalisées qui facilitent la compréhension, la navigation et la cohérence graphique dans les services publics numériques.
-summary: Cette page présente les principes de conception et d’utilisation des pictogrammes dans le Système de Design de l'État. Elle décrit leur construction selon une grille précise, leur style filaire, les règles d’usage des couleurs et les méthodes d’intégration pour designers et développeurs. Elle détaille également le processus de contribution à la librairie officielle, les formats attendus et les spécifications techniques à respecter pour proposer un pictogramme compatible.
+summary: Cette page présente les principes de conception et d’utilisation des pictogrammes dans le dedesfr. Elle décrit leur construction selon une grille précise, leur style filaire, les règles d’usage des couleurs et les méthodes d’intégration pour designers et développeurs. Elle détaille également le processus de contribution à la librairie officielle, les formats attendus et les spécifications techniques à respecter pour proposer un pictogramme compatible.
 order: 11
 ---
 
@@ -22,12 +22,12 @@ Il aide l’utilisateur à se repérer et à comprendre l’action, l’objet ou
 
 ### Les grands principes
 
-Les pictogrammes suivent les principes de design du Système de Design de l'État destinés à encadrer le travail de conception auquel viennent s’ajouter 3 principes additionnels.
+Les pictogrammes suivent les principes de design du dedesfr destinés à encadrer le travail de conception auquel viennent s’ajouter 3 principes additionnels.
 
 Un pictogrammes se doit d'être :
 
 - **Explicite**: le pictogramme doit clairement évoquer un élément du monde réel ou une information. L’association entre le signifiant et le signifié doit être facile et immédiate ; pour cela, l’illustration doit être suffisamment détaillée mais comporter un minimum d'éléments superflus.
-- **Cohérent**: le pictogramme doit s’insérer sans effort dans l’univers graphique du Système de Design de l'État, et plus particulièrement la collection existante. Pour cela, il suffit de reprendre les fondamentaux (formes et couleurs) et d’avoir une construction harmonieuse et équilibrée.
+- **Cohérent**: le pictogramme doit s’insérer sans effort dans l’univers graphique du dedesfr, et plus particulièrement la collection existante. Pour cela, il suffit de reprendre les fondamentaux (formes et couleurs) et d’avoir une construction harmonieuse et équilibrée.
 - **Rassurant**: un pictogramme se veut avenant, à travers l’utilisation de formes simples et familières ; il inspire doublement confiance : par la simplicité de sa signification, et son aspect agréable à l’œil via des formes arrondies et évocatrices.
 
 ### Les détails de construction
@@ -52,7 +52,7 @@ L’espacement minimal à mettre en place est de 2 pixels, soit un carré. Dans 
 
 #### ✏️ Le style
 
-Les pictogrammes du Système de Design de l'État est filaire et aérien. Ceux-ci sont dessinés sur une ligne de 2 pixels centrée.
+Les pictogrammes du dedesfr est filaire et aérien. Ceux-ci sont dessinés sur une ligne de 2 pixels centrée.
 
 ![](../_asset/pictogram/style-filaire.png)
 
@@ -244,7 +244,7 @@ Pour déplacer le pictogramme à l’intérieur de son fond plus grand, ajouter 
 
 ### La contribution
 
-En tant qu’utilisateur, vous pouvez contribuer à la création de la librairie de pictogrammes illustratifs. Pour cela, rien de plus simple. Il vous suffit d’envoyer à l'équipe du Système de Design de l'État, un export de votre réalisation. Toutefois, l'équipe se réserve le droit de procéder à quelques ajustements en vue de l’intégration du pictogramme à la librairie.
+En tant qu’utilisateur, vous pouvez contribuer à la création de la librairie de pictogrammes illustratifs. Pour cela, rien de plus simple. Il vous suffit d’envoyer à l'équipe du dedesfr, un export de votre réalisation. Toutefois, l'équipe se réserve le droit de procéder à quelques ajustements en vue de l’intégration du pictogramme à la librairie.
 
 #### Les spécifications du fichier
 
@@ -258,7 +258,7 @@ En tant qu’utilisateur, vous pouvez contribuer à la création de la librairie
 
 ![](../_asset/pictogram/specifications-export.jpg)
 
-- Utiliser les tokens de décisions adaptés issus du Système de Design de l'État (`$artwork-major-blue-france`, `$artwork-minor-red-marianne` et `$artwork-decorative-blue-france`)
+- Utiliser les tokens de décisions adaptés issus du dedesfr (`$artwork-major-blue-france`, `$artwork-minor-red-marianne` et `$artwork-decorative-blue-france`)
 
 #### L’envoi du fichier
 
@@ -282,4 +282,4 @@ Après la validation du formulaire, vous recevrez un email vous confirmant que v
 Dans les 48h ouvrées, vous recevrez un deuxième message électronique vous informant que votre demande a été prise en compte. Une fois que celle-ci a été prise en compte, le pictogramme peut être ajusté en vue de son intégration dans la librairie Design.
 
 **Étape 5 (facultative)**<br>
-Afin d'accélérer le processus d'intégration dans la librairie Dev, vous pouvez nous fournir le SVG formaté tel que décrit précédemment. Pour cela, il vous suffit de proposer une Pull Request sur le [dépôt GitHub](https://github.com/GouvernementFR/dsfr) du Système de Design de l'État. Le SVG doit être placé dans un dossier adéquat de `src/dsfr/utility/pictograms`.
+Afin d'accélérer le processus d'intégration dans la librairie Dev, vous pouvez nous fournir le SVG formaté tel que décrit précédemment. Pour cela, il vous suffit de proposer une Pull Request sur le [dépôt GitHub](https://github.com/GouvernementFR/dsfr) du dedesfr. Le SVG doit être placé dans un dossier adéquat de `src/dsfr/utility/pictograms`.

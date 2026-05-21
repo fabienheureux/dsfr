@@ -1,7 +1,7 @@
 {
-  "name": "@gouvfr/dsfr-sb",
+  "name": "@fabienheureux/dedesfr-sb",
   "version": "1.0.0",
-  "description": "Storybook du Système de Design de l'Etat - DSFR",
+  "description": "Storybook du dedesfr - DSFR",
   "license": "MIT",
   "author": "Service d'Information du Gouvernement <maxime.beaugrand@pm.gouv.fr>",
   "engines": {

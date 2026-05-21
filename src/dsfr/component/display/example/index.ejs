@@ -33,10 +33,10 @@ let dataFooter = {
     content: {
       desc: lorem(),
       links: [
-        {label: 'info.gouv.fr', href: 'https://info.gouv.fr', blank: true, attributes: { title: getBlankTitle('info.gouv.fr') }},
-        {label: 'service-public.gouv.fr', href: 'https://service-public.gouv.fr', blank: true, attributes: { title: getBlankTitle('service-public.gouv.fr') }},
-        {label: 'legifrance.gouv.fr', href: 'https://legifrance.gouv.fr', blank: true, attributes: { title: getBlankTitle('legifrance.gouv.fr') }},
-        {label: 'data.gouv.fr', href: 'https://data.gouv.fr', blank: true, attributes: { title: getBlankTitle('data.gouv.fr') }}
+        {label: 'info.gouv.fr', href: 'https://example.org/info', blank: true, attributes: { title: getBlankTitle('info.gouv.fr') }},
+        {label: 'service-public.gouv.fr', href: 'https://example.org/service', blank: true, attributes: { title: getBlankTitle('service-public.gouv.fr') }},
+        {label: 'legifrance.gouv.fr', href: 'https://example.org/legifrance', blank: true, attributes: { title: getBlankTitle('legifrance.gouv.fr') }},
+        {label: 'data.gouv.fr', href: 'https://example.org/data', blank: true, attributes: { title: getBlankTitle('data.gouv.fr') }}
       ]
     },
     bottom: {
@@ -52,7 +52,7 @@ let dataFooter = {
           attributes: attrModal
         }
       ],
-      copyright: `Sauf mention contraire, tous les contenus de ce site sont sous <a href="https://github.com/etalab/licence-ouverte/blob/master/LO.md" target="_blank" rel="noopener external" title="${getBlankTitle('licence etalab-2.0')}">licence etalab-2.0</a>`
+      copyright: `Sauf mention contraire, tous les contenus de ce site sont sous <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener external" title="${getBlankTitle('MIT license')}">MIT license</a>`
     }
 }
 %>

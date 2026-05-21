@@ -75,14 +75,14 @@ Couleurs utilisées exclusivement pour représenter des états et des statuts.
 
 ### Couleurs illustratives
 
-Couleurs complémentaires de la charte de l'État, pouvant servir à la composition d’illustration. Dans le contexte du Système de Design de l'État, ces couleurs sont également utilisables pour accentuer des composants, c’est-à-dire varier la couleur de certains éléments (texte, fonds, bordures) pour apporter de la diversité ou une hiérarchie visuelle.
+Couleurs complémentaires de la charte de l'État, pouvant servir à la composition d’illustration. Dans le contexte du dedesfr, ces couleurs sont également utilisables pour accentuer des composants, c’est-à-dire varier la couleur de certains éléments (texte, fonds, bordures) pour apporter de la diversité ou une hiérarchie visuelle.
 
 L’utilisation des couleurs illustratives est possible sur certains composants :
 Voir la liste des composants accentuables.
 
 <iframe id="accent-frame" class="fr-mb-3w fr-responsive-img" title="Palette de couleurs illustratives" src="/static/html/v1.14/palette/accent.html" onload="this.style.height=(this.contentWindow.document.body.scrollHeight+20)+'px';" data-fr-js-ratio="true" style="height: 24341px;"> </iframe>
 
-Le Système de Design de l'État propose des composants adaptés à deux modes de couleurs :
+Le dedesfr propose des composants adaptés à deux modes de couleurs :
 
 - Le thème clair : pour être accessible sur fond clair.
 - Le thème sombre : pour être accessible sur fond foncé.
@@ -211,9 +211,9 @@ L’accentuation des composants est réglementée : un tableau récapitulatif de
 - [Tag](../../../../component/tag/_part/doc/index.md) (Fond , texte et icône)
 - [Tuile](../../../../component/tile/_part/doc/index.md) (Fond blanc ou gris)
 
-D’autres composants seront ajoutés à ce périmètre au fur et à mesure des mises à jour du Système de Design de l'État. N’hésitez pas à nous faire des suggestions sur le sujet, sur le Slack ou en ouvrant un ticket.
+D’autres composants seront ajoutés à ce périmètre au fur et à mesure des mises à jour du dedesfr. N’hésitez pas à nous faire des suggestions sur le sujet, sur le Slack ou en ouvrant un ticket.
 
-### Au-delà du Système de Design de l'État
+### Au-delà du dedesfr
 
 Si vous êtes amenés à créer des pages uniques ou des composants inédits, prenez soin d’utiliser au maximum les [tokens de décisions](../color/index.md). Si ce n’est pas possible, merci de respecter les correspondances clair / sombre indiquées ci-dessus.
 

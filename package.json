@@ -1,14 +1,14 @@
 {
-  "name": "@gouvfr/dsfr",
+  "name": "@fabienheureux/dedesfr",
   "version": "1.14.4",
-  "description": "Système de Design de l'Etat - DSFR",
-  "repository": "git@github.com:GouvernementFR/dsfr.git",
-  "author": "Service d'Information du Gouvernement <maxime.beaugrand@pm.gouv.fr>",
+  "description": "dedesfr — soft-fork of the French DSFR with neutral identity (system-ui fonts, Radix palette/icons)",
+  "repository": "git@github.com:fabienheureux/dsfr.git",
+  "author": "fabienheureux <contact@fabienlefrapper.me>",
   "license": "SEE LICENSE IN LICENSE.md",
   "config": {
     "prefix": "fr",
     "namespace": "dsfr",
-    "organisation": "@gouvfr"
+    "organisation": "@fabienheureux"
   },
   "engines": {
     "node": "^20.19.0 || ^22.12.0 || >=24.0.0"

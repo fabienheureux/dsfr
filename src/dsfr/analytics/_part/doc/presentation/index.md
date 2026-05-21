@@ -37,7 +37,7 @@ Le Système de Design apporte avec lui un outil de collecte de données basé su
 
 Cette API embarque nativement les marqueurs de suivi de la performance, ce qui permet d'éviter la création d'un plan de marquage sur vos projets.
 
-Une documentation de prise en main est disponible pour vous aider à comprendre la gestion du marquage présent dans le Système de Design de l'Etat.
+Une documentation de prise en main est disponible pour vous aider à comprendre la gestion du marquage présent dans le dedesfr.
 
 [Consulter la documentation technique](../code/index.md)
 
